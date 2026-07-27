@@ -12,7 +12,7 @@ Minha formação foi construída de maneira progressiva, sempre aprofundando meu
 
 ```text
 2017 ───────────────► 2022
-🎓 Engenharia de Produção
+ Engenharia de Produção
         │
         ▼
 2022 ───────────────► 2024
